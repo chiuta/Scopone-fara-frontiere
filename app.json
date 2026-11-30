@@ -18,8 +18,8 @@
   "storageKeys": [
     "scopone.prefs.v1"
   ],
-  "sizeBytes": 992296,
-  "sha256": "9fce853c4b4b71bee9551013e83cc057dd41da6c77bdc1bac223fc5cb37a75a4",
+  "sizeBytes": 994590,
+  "sha256": "f85ef7ca577ed63a662581dcc8b43039fd0f1371506e63e9abc7c5f9ee42d72f",
   "csp": {
     "present": true,
     "directives": {
