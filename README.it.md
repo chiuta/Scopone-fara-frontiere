@@ -81,7 +81,7 @@ Scarica `index.html` e aprilo nel browser; funziona senza Internet.
 
 ## Licenza
 
-MIT — vedi il file LICENSE
+Apache-2.0 — vedi il file LICENSE
 
 ## Autore
 
@@ -89,7 +89,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Riepilogo
 
-Atlante offline in un unico file della famiglia Scopa/Scopone con un mazzo italiano da 40 carte (semi SVG originali, modalità con semi francesi): 8 varianti giocabili contro un'IA locale (Scopa, Scopone 9+4 ⚠nome, Scopone a 10 carte ⚠nome — le fonti non concordano su quale sia lo «scientifico», Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 solo nell'atlante. Interfaccia in 8 lingue, testi lunghi in RO+EN. Generatore esaustivo delle prese legali verificato con la forza bruta; 500 partite IA contro IA per variante senza violazioni. Nessuna rete, nessuna telemetria. Licenza MIT.
+Atlante offline in un unico file della famiglia Scopa/Scopone con un mazzo italiano da 40 carte (semi SVG originali, modalità con semi francesi): 8 varianti giocabili contro un'IA locale (Scopa, Scopone 9+4 ⚠nome, Scopone a 10 carte ⚠nome — le fonti non concordano su quale sia lo «scientifico», Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 solo nell'atlante. Interfaccia in 8 lingue, testi lunghi in RO+EN. Generatore esaustivo delle prese legali verificato con la forza bruta; 500 partite IA contro IA per variante senza violazioni. Nessuna rete, nessuna telemetria. Licenza Apache-2.0.
 
 ## Novità (v1.1.0)
 

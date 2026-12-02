@@ -81,7 +81,7 @@ Laden Sie `index.html` herunter und öffnen Sie sie im Browser; sie funktioniert
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Autor
 

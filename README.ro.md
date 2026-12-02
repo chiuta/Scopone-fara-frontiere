@@ -93,7 +93,7 @@ Un singur fișier, `index.html`: fără CDN, fără fonturi sau scripturi extern
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Autor
 
@@ -101,7 +101,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Rezumat
 
-Atlas offline într-un singur fișier al familiei Scopa/Scopone cu pachet italian de 40 de cărți (culori SVG originale, mod cu culori franceze): 8 variante jucabile împotriva unui AI local (Scopa, Scopone 9+4 ⚠nume, Scopone cu 10 cărți ⚠nume — sursele nu se pun de acord care este „scientifico”, Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 doar în atlas. Interfață în 8 limbi, texte lungi RO+EN. Generator exhaustiv de capturi legale verificat față de forța brută; 500 de meciuri AI contra AI pentru fiecare variantă, fără încălcări. Fără rețea, fără telemetrie. Licență MIT.
+Atlas offline într-un singur fișier al familiei Scopa/Scopone cu pachet italian de 40 de cărți (culori SVG originale, mod cu culori franceze): 8 variante jucabile împotriva unui AI local (Scopa, Scopone 9+4 ⚠nume, Scopone cu 10 cărți ⚠nume — sursele nu se pun de acord care este „scientifico”, Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 doar în atlas. Interfață în 8 limbi, texte lungi RO+EN. Generator exhaustiv de capturi legale verificat față de forța brută; 500 de meciuri AI contra AI pentru fiecare variantă, fără încălcări. Fără rețea, fără telemetrie. Licență Apache-2.0.
 
 ## Funcții noi (v1.1.0)
 

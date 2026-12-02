@@ -81,7 +81,7 @@ Transfira `index.html` e abra-o no navegador; funciona sem internet.
 
 ## Licença
 
-MIT — veja o ficheiro LICENSE
+Apache-2.0 — veja o ficheiro LICENSE
 
 ## Autor
 
@@ -89,7 +89,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Resumo
 
-Atlas offline, num único ficheiro, da família Scopa/Scopone com baralho italiano de 40 cartas (naipes SVG originais, modo de naipes franceses): 8 variantes jogáveis contra uma IA local (Scopa, Scopone 9+4 ⚠nome, Scopone de 10 cartas ⚠nome — as fontes divergem sobre qual é o «scientifico», Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠) e 7 apenas no atlas. Interface em 8 idiomas, textos longos em RO+EN. Gerador exaustivo de capturas legais verificado por força bruta; 500 partidas IA contra IA por variante sem violações. Sem rede, sem telemetria. Licença MIT.
+Atlas offline, num único ficheiro, da família Scopa/Scopone com baralho italiano de 40 cartas (naipes SVG originais, modo de naipes franceses): 8 variantes jogáveis contra uma IA local (Scopa, Scopone 9+4 ⚠nome, Scopone de 10 cartas ⚠nome — as fontes divergem sobre qual é o «scientifico», Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠) e 7 apenas no atlas. Interface em 8 idiomas, textos longos em RO+EN. Gerador exaustivo de capturas legais verificado por força bruta; 500 partidas IA contra IA por variante sem violações. Sem rede, sem telemetria. Licença Apache-2.0.
 
 ## Novidades (v1.1.0)
 

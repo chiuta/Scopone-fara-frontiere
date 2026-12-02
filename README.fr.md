@@ -81,7 +81,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; il fonctionne sans 
 
 ## Licence
 
-MIT — voir le fichier LICENSE
+Apache-2.0 — voir le fichier LICENSE
 
 ## Auteur
 
@@ -89,7 +89,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Résumé
 
-Atlas hors ligne, en un seul fichier, de la famille Scopa/Scopone avec un jeu italien de 40 cartes (couleurs SVG originales, mode couleurs françaises) : 8 variantes jouables contre une IA locale (Scopa, Scopone 9+4 ⚠nom, Scopone à 10 cartes ⚠nom — les sources ne s'accordent pas sur celle qui est « scientifico », Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 réservées à l'atlas. Interface en 8 langues, longs textes en RO+EN. Générateur exhaustif des prises légales vérifié par force brute ; 500 parties IA contre IA par variante sans violation. Pas de réseau, pas de télémétrie. Licence MIT.
+Atlas hors ligne, en un seul fichier, de la famille Scopa/Scopone avec un jeu italien de 40 cartes (couleurs SVG originales, mode couleurs françaises) : 8 variantes jouables contre une IA locale (Scopa, Scopone 9+4 ⚠nom, Scopone à 10 cartes ⚠nom — les sources ne s'accordent pas sur celle qui est « scientifico », Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 réservées à l'atlas. Interface en 8 langues, longs textes en RO+EN. Générateur exhaustif des prises légales vérifié par force brute ; 500 parties IA contre IA par variante sans violation. Pas de réseau, pas de télémétrie. Licence Apache-2.0.
 
 ## Nouveautés (v1.1.0)
 

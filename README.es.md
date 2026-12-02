@@ -81,7 +81,7 @@ Descarga `index.html` y ábrelo en el navegador; funciona sin internet.
 
 ## Licencia
 
-MIT — véase el archivo LICENSE
+Apache-2.0 — véase el archivo LICENSE
 
 ## Autor
 
@@ -89,7 +89,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Resumen
 
-Atlas sin conexión, de un único archivo, de la familia Scopa/Scopone con una baraja italiana de 40 cartas (palos SVG originales, modo de baraja francesa): 8 variantes jugables contra una IA local (Scopa, Scopone 9+4 ⚠nombre, Scopone de 10 cartas ⚠nombre — las fuentes discrepan sobre cuál es el «scientifico», Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 solo en el atlas. Interfaz en 8 idiomas, textos largos en RO+EN. Generador exhaustivo de capturas legales verificado contra fuerza bruta; 500 partidas IA contra IA por variante sin infracciones. Sin red, sin telemetría. Licencia MIT.
+Atlas sin conexión, de un único archivo, de la familia Scopa/Scopone con una baraja italiana de 40 cartas (palos SVG originales, modo de baraja francesa): 8 variantes jugables contra una IA local (Scopa, Scopone 9+4 ⚠nombre, Scopone de 10 cartas ⚠nombre — las fuentes discrepan sobre cuál es el «scientifico», Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 solo en el atlas. Interfaz en 8 idiomas, textos largos en RO+EN. Generador exhaustivo de capturas legales verificado contra fuerza bruta; 500 partidas IA contra IA por variante sin infracciones. Sin red, sin telemetría. Licencia Apache-2.0.
 
 ## Novedades (v1.1.0)
 
