@@ -88,7 +88,7 @@ Apache-2.0 — lásd a LICENSE fájlt
 Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Összefoglaló
-Egyfájlos, offline atlasz a Scopa/Scopone családról 40 lapos olasz paklival (saját SVG színek, francia színű mód): 8 változat játszható helyi MI ellen (Scopa, Scopone 9+4 ⚠név, Scopone 10 lapos ⚠név — a források nem értenek egyet abban, hogy melyik a „scientifico”, Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 csak az atlaszban szerepel. Felület 8 nyelven, a hosszú szövegek RO+EN. A teljes körű szabályos ütéskereső generátort nyers erővel ellenőriztük; változatonként 500 MI–MI játszma szabálysértés nélkül. Hálózat és telemetria nélkül. MIT licenc.
+Egyfájlos, offline atlasz a Scopa/Scopone családról 40 lapos olasz paklival (saját SVG színek, francia színű mód): 8 változat játszható helyi MI ellen (Scopa, Scopone 9+4 ⚠név, Scopone 10 lapos ⚠név — a források nem értenek egyet abban, hogy melyik a „scientifico”, Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 csak az atlaszban szerepel. Felület 8 nyelven, a hosszú szövegek RO+EN. A teljes körű szabályos ütéskereső generátort nyers erővel ellenőriztük; változatonként 500 MI–MI játszma szabálysértés nélkül. Hálózat és telemetria nélkül. Apache-2.0 licenc.
 
 ## Újdonságok (v1.1.0)
 
