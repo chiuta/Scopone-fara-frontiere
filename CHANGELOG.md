@@ -2,6 +2,13 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH. Istoricul versiunilor 1.x se află în secțiunea „Istoric / Changelog” din `README.ro.md`.
 
+## 2.1.5 — 2026-12-13
+
+Audit adversarial (13 decembrie 2026):
+
+- **SEO:** `rel=canonical`, Open Graph și Twitter complete (cu `og:image` din depozit), date structurate JSON-LD `WebApplication`, `robots.txt` și `sitemap.xml`; descrierea `meta` scurtată sub 160 de caractere. `meta referrer` rămâne `no-referrer`.
+- fff-info / `app.json` regenerate (suma SHA-256 declarată rămăsese în urma relicențierii).
+
 ## 2.1.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
