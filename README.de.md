@@ -89,7 +89,7 @@ Alexio — Alexandru-Ionuț Chiuță · alexio@trom.tf
 
 ## Zusammenfassung
 
-Offline-Atlas in einer einzigen Datei zur Scopa-/Scopone-Familie mit einem italienischen 40-Karten-Blatt (eigene SVG-Farben, Modus mit französischen Farben): 8 gegen eine lokale KI spielbare Varianten (Scopa, Scopone 9+4 ⚠Name, Scopone mit 10 Karten ⚠Name — die Quellen sind uneins, welches das „scientifico“ ist, Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 nur im Atlas. Oberfläche in 8 Sprachen, lange Texte auf RO+EN. Ein erschöpfender Generator legaler Züge, gegen Brute-Force geprüft; 500 KI-gegen-KI-Partien pro Variante ohne Regelverstöße. Kein Netzwerk, keine Telemetrie. MIT-Lizenz.
+Offline-Atlas in einer einzigen Datei zur Scopa-/Scopone-Familie mit einem italienischen 40-Karten-Blatt (eigene SVG-Farben, Modus mit französischen Farben): 8 gegen eine lokale KI spielbare Varianten (Scopa, Scopone 9+4 ⚠Name, Scopone mit 10 Karten ⚠Name — die Quellen sind uneins, welches das „scientifico“ ist, Scopa a 15, Asso piglia tutto ⚠, Scopa d'assi ⚠, Cirulla ⚠, Rubamazzo ⚠), 7 nur im Atlas. Oberfläche in 8 Sprachen, lange Texte auf RO+EN. Ein erschöpfender Generator legaler Züge, gegen Brute-Force geprüft; 500 KI-gegen-KI-Partien pro Variante ohne Regelverstöße. Kein Netzwerk, keine Telemetrie. Apache-2.0-Lizenz.
 
 ## Neue Funktionen (v1.1.0)
 
