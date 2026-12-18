@@ -18,8 +18,8 @@
   "storageKeys": [
     "scopone.prefs.v1"
   ],
-  "sizeBytes": 1045543,
-  "sha256": "3eb075f54c83780eff2fb5e0817937f671b1ff757233aea4e8acd3c1875e6ffc",
+  "sizeBytes": 1047164,
+  "sha256": "6df5d2ad4c65c48ebcbcd9be0f6bfbdbbcff5410df3937d574f8cea8841a45de",
   "csp": {
     "present": true,
     "directives": {
@@ -96,10 +96,10 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 0,
-      "a11y": 0,
-      "bp": 0,
-      "seo": 0
+      "perf": 60,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
     },
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
