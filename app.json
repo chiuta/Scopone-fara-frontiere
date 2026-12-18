@@ -18,8 +18,8 @@
   "storageKeys": [
     "scopone.prefs.v1"
   ],
-  "sizeBytes": 1015958,
-  "sha256": "0f90d131de90134a0c8f12917bfc0505a30d8adcef4f1ddb02bdeccd06d2c7b3",
+  "sizeBytes": 1045543,
+  "sha256": "3eb075f54c83780eff2fb5e0817937f671b1ff757233aea4e8acd3c1875e6ffc",
   "csp": {
     "present": true,
     "directives": {
@@ -63,6 +63,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -72,7 +73,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -83,6 +84,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -91,5 +93,16 @@
       "tts"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 0,
+      "a11y": 0,
+      "bp": 0,
+      "seo": 0
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
