@@ -1,7 +1,7 @@
 /* fff-pwa v1 · generat de fff-kit/pwa/pwa.mjs · fără cereri externe, fără importScripts */
 'use strict';
 var SLUG = "scopone-fara-frontiere", VERSION = "2.2.0";
-var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.ub641895b';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
+var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.uff9813bb';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
 var SHELL = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 /*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
