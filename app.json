@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "scopone",
   "name": "Scopone fără frontiere",
-  "version": "2.2.0",
-  "updated": "2026-12-26",
+  "version": "2.2.1",
+  "updated": "2026-12-27",
   "description": "Atlas al familiei Scopa/Scopone cu pachetul italian de 40 de cărți: Scopa, Scopone, Scopa a 15, Cirulla, Rubamazzo și altele, jucabile contra AI, offline.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
   "storageKeys": [
     "scopone.prefs.v1"
   ],
-  "sizeBytes": 1056596,
-  "sha256": "129826624f64080af4f2b66b24717ee0a8cab29283f010d063de40c166a80834",
+  "sizeBytes": 1057355,
+  "sha256": "77ca6285603a1bf7461796c4af66d745f6043fff35e6fcc9bfad5ed95b24f2f2",
   "csp": {
     "present": true,
     "directives": {
@@ -73,7 +73,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",
